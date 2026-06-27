@@ -1,0 +1,306 @@
+[
+  {
+    "id": "1",
+    "question": "Introduce yourself"
+  },
+  {
+    "id": "10",
+    "question": "Can you give an example of a time when you successfully implemented a solution to improve a process or procedure?"
+  },
+  {
+    "id": "11",
+    "question": "Tell me about a time when you had to step into a role outside of your expertise to support the team's objectives."
+  },
+  {
+    "id": "12",
+    "question": "How do you respond to change?"
+  },
+  {
+    "id": "13",
+    "question": "What was the toughest decision you ever had to make?"
+  },
+  {
+    "id": "14",
+    "question": "What is your greatest fear?"
+  },
+  {
+    "id": "15",
+    "question": "Describe a project where you took the lead in implementing a new strategy or process, driving positive change within your team or organization."
+  },
+  {
+    "id": "16",
+    "question": "Describe a situation where you identified a problem before it became significant. What steps did you take to address it?"
+  },
+  {
+    "id": "17",
+    "question": "How would you rate yourself on a scale of 1 to 10?"
+  },
+  {
+    "id": "18",
+    "question": "How do you handle stress and anxiety?"
+  },
+  {
+    "id": "19",
+    "question": "Tell me about a time when you were not satisfied with your performance?"
+  },
+  {
+    "id": "2",
+    "question": "What are your greatest strengths and weaknesses?"
+  },
+  {
+    "id": "20",
+    "question": "Can you give an example of a time when you successfully managed multiple competing priorities?"
+  },
+  {
+    "id": "21",
+    "question": "Where do you see yourself in the next 5 years?"
+  },
+  {
+    "id": "22",
+    "question": "Why should a company hire you?"
+  },
+  {
+    "id": "23",
+    "question": "Are you reliable? or Can I trust you with responsibilities?"
+  },
+  {
+    "id": "24",
+    "question": "What makes you angry?"
+  },
+  {
+    "id": "25",
+    "question": "Can you give an example of a time when you had to persuade others to adopt your ideas or proposals?"
+  },
+  {
+    "id": "26",
+    "question": "Can you give an example of a time when you had to take the initiative to solve a problem without being asked?"
+  },
+  {
+    "id": "27",
+    "question": "Are you open to take risks? or Do you like experimenting?"
+  },
+  {
+    "id": "28",
+    "question": "What is your dream company like?"
+  },
+  {
+    "id": "29",
+    "question": "Do you have a good work ethic?"
+  },
+  {
+    "id": "3",
+    "question": "How do you handle changes or unexpected situations in the workplace?"
+  },
+  {
+    "id": "30",
+    "question": "Tell me about a time when you recognized and capitalized on the unique strengths of individual team members to achieve a common goal."
+  },
+  {
+    "id": "31",
+    "question": "Tell me about a time when you successfully resolved a long-standing issue that had been impeding progress within your team or organization."
+  },
+  {
+    "id": "32",
+    "question": "How do you improve your knowledge?"
+  },
+  {
+    "id": "33",
+    "question": "What are your hobbies?"
+  },
+  {
+    "id": "34",
+    "question": "Can you give an example of a time when you led by example to promote a positive work culture or values?"
+  },
+  {
+    "id": "35",
+    "question": "Describe a project where you encouraged open communication and feedback among team members, leading to improved collaboration and outcomes."
+  },
+  {
+    "id": "36",
+    "question": "Is there anything that makes you different from other candidates?"
+  },
+  {
+    "id": "37",
+    "question": "Can you describe your time management skills?"
+  },
+  {
+    "id": "38",
+    "question": "Can you describe a situation where you had to overcome a significant challenge in a team setting?"
+  },
+  {
+    "id": "39",
+    "question": "What do you do to ensure that your task is completed effectively?"
+  },
+  {
+    "id": "4",
+    "question": "What is your biggest achievement so far?"
+  },
+  {
+    "id": "40",
+    "question": "Can you give an example of a time when you demonstrated leadership skills?"
+  },
+  {
+    "id": "41",
+    "question": "What are the three things that are most important for you in a job?"
+  },
+  {
+    "id": "42",
+    "question": "How did you handle disagreements?"
+  },
+  {
+    "id": "43",
+    "question": "Tell me about a time where you experienced difficulty while working on a project, how did you handle it?"
+  },
+  {
+    "id": "44",
+    "question": "What makes you happy?"
+  },
+  {
+    "id": "45",
+    "question": "Can you give an example of a situation where you mentored a junior colleague, helping them grow professionally and personally?"
+  },
+  {
+    "id": "46",
+    "question": "What are you passionate about?"
+  },
+  {
+    "id": "47",
+    "question": "What motivates you to perform at your best in the workplace?"
+  },
+  {
+    "id": "48",
+    "question": "Describe a time when you proactively sought out opportunities to develop new skills or knowledge relevant to your role."
+  },
+  {
+    "id": "49",
+    "question": "Can you give an example of a situation where you leveraged technology or automation to streamline a process and increase efficiency?"
+  },
+  {
+    "id": "5",
+    "question": "Tell me about a time when you went above and beyond the call of duty to achieve a goal or deliver results."
+  },
+  {
+    "id": "50",
+    "question": "Share a story of a project where you collaborated with a cross-functional team to deliver exceptional results."
+  },
+  {
+    "id": "51",
+    "question": "Describe a situation where you had to adapt to a change in the work environment."
+  },
+  {
+    "id": "52",
+    "question": "What are you most proud of?"
+  },
+  {
+    "id": "53",
+    "question": "What do you think is an ideal work environment?"
+  },
+  {
+    "id": "54",
+    "question": "Tell me about a project you initiated or led that had a positive impact on your team or organization."
+  },
+  {
+    "id": "55",
+    "question": "Can you give an example of a time when you had to resolve a disagreement or misunderstanding within a team?"
+  },
+  {
+    "id": "56",
+    "question": "How do you deal with criticism?"
+  },
+  {
+    "id": "57",
+    "question": "Tell me about a time when you failed to meet a goal or objective. How did you handle it?"
+  },
+  {
+    "id": "58",
+    "question": "What has been your greatest failure?"
+  },
+  {
+    "id": "59",
+    "question": "Tell me about a time when you had to resolve a conflict with a coworker or team member."
+  },
+  {
+    "id": "6",
+    "question": "Give me an example of your creativity."
+  },
+  {
+    "id": "60",
+    "question": "Share a story of a project where you led the team in developing and implementing a solution that resulted in significant cost savings or revenue growth."
+  },
+  {
+    "id": "61",
+    "question": "Tell me about a time when you had to work on a project outside of your comfort zone. How did you handle it?"
+  },
+  {
+    "id": "62",
+    "question": "Are you an organized person?"
+  },
+  {
+    "id": "63",
+    "question": "What do you always regret? Or Do you have any regrets?"
+  },
+  {
+    "id": "64",
+    "question": "Share a story of how you took ownership of a project that was struggling and turned it into a success through your initiative."
+  },
+  {
+    "id": "65",
+    "question": "Can you give an example of a situation where you successfully motivated a disengaged team member to contribute effectively to a project?"
+  },
+  {
+    "id": "66",
+    "question": "How do you learn new skills?"
+  },
+  {
+    "id": "67",
+    "question": "Describe a situation where you had to prioritize tasks under tight deadlines."
+  },
+  {
+    "id": "68",
+    "question": "How quickly do you adapt to new technology?"
+  },
+  {
+    "id": "69",
+    "question": "Can you give an example of a time when you facilitated a productive team meeting or discussion?"
+  },
+  {
+    "id": "7",
+    "question": "How do you work under pressure? Can you handle the pressure?"
+  },
+  {
+    "id": "70",
+    "question": "Describe a project where you collaborated with stakeholders to define the problem and develop a solution that met everyone's needs."
+  },
+  {
+    "id": "71",
+    "question": "What is your dream job like?"
+  },
+  {
+    "id": "72",
+    "question": "What are your weaknesses?"
+  },
+  {
+    "id": "73",
+    "question": "Tell me about a time when you proposed an innovative idea that significantly improved team efficiency or productivity."
+  },
+  {
+    "id": "74",
+    "question": "Can you give an example of a time when you coached or mentored a colleague to help them achieve their goals?"
+  },
+  {
+    "id": "75",
+    "question": "Share a story of a time when you rallied your team during a crisis, fostering resilience and determination."
+  },
+  {
+    "id": "76",
+    "question": "Tell me about yourself"
+  },
+  {
+    "id": "8",
+    "question": "If you won a Rs.10-crore lottery, would you still work?"
+  },
+  {
+    "id": "9",
+    "question": "What motivates you?"
+  }
+]

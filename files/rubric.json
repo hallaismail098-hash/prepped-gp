@@ -1,0 +1,51 @@
+{
+  "directions": {
+    "speaking_rate_wpm": "band",
+    "filler_ratio": "low",
+    "silence_ratio": "band",
+    "f0_std": "high",
+    "f0_range": "high",
+    "rms_mean": "high",
+    "type_token_ratio": "high",
+    "word_count": "high",
+    "words_per_sentence": "band",
+    "star_components": "high",
+    "sentiment_compound": "high",
+    "eye_contact_proxy": "high",
+    "face_detect_ratio": "high",
+    "posture_instability": "low",
+    "head_movement": "low",
+    "facial_expressivity": "high",
+    "gesture_ratio": "high"
+  },
+  "dimensions": {
+    "speaking_skills": {
+      "speaking_rate_wpm": 1.0,
+      "filler_ratio": 1.5,
+      "silence_ratio": 1.0,
+      "f0_range": 1.0,
+      "words_per_sentence": 0.5
+    },
+    "confidence_score": {
+      "f0_std": 1.0,
+      "rms_mean": 1.0,
+      "filler_ratio": 1.0,
+      "silence_ratio": 1.0,
+      "eye_contact_proxy": 0.5,
+      "posture_instability": 1.0
+    },
+    "facial_expression": {
+      "facial_expressivity": 1.5,
+      "eye_contact_proxy": 0.5,
+      "face_detect_ratio": 0.5,
+      "head_movement": 1.0
+    },
+    "answer_score": {
+      "word_count": 1.0,
+      "type_token_ratio": 1.0,
+      "star_components": 1.5,
+      "words_per_sentence": 0.5,
+      "sentiment_compound": 0.5
+    }
+  }
+}

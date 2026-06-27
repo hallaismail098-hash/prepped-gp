@@ -1,0 +1,39 @@
+# Prepped — interview analysis pipeline (pretrained extractors + rubric scoring)
+# Recommended: Python 3.11  (mediapipe does not yet support 3.13)
+
+# --- core ---
+numpy
+pandas
+tqdm
+
+# --- audio / speech ---
+faster-whisper          # transcription (efficient Whisper)
+librosa                 # prosody features
+praat-parselmouth       # pitch / jitter / shimmer
+soundfile               # audio IO
+imageio-ffmpeg          # bundles an ffmpeg binary so you don't need a system install
+
+# --- video / non-verbal ---
+opencv-python
+mediapipe               # face / pose / hand landmarks
+
+# --- text / NLP ---
+transformers
+sentence-transformers
+torch                   # backend for the two libs above
+
+# --- modeling / eval (optional small scoring head + validation) ---
+scikit-learn
+scipy
+
+# --- API server ---
+fastapi
+uvicorn[standard]
+anthropic
+
+# --- CV parsing (optional, used by /questions/generate) ---
+pypdf
+python-docx
+
+# --- sentiment (used by analyze.py) ---
+vaderSentiment
